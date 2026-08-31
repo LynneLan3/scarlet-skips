@@ -1,0 +1,428 @@
+{
+  "game": {
+    "name": "Scarlet Skips",
+    "slug": "scarlet-skips",
+    "accent": "#d94f70",
+    "accentForeground": "#ffffff"
+  },
+  "navigation": {
+    "primary": [
+      {
+        "id": "play",
+        "label": "Play",
+        "href": "/controls-and-timing/",
+        "groups": [
+          {
+            "id": "play-basics",
+            "label": "Basics",
+            "items": [
+              {
+                "id": "controls-and-timing",
+                "label": "Controls & Timing",
+                "href": "/controls-and-timing/",
+                "pageId": "controls-and-timing"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "builds",
+        "label": "Build Decisions",
+        "href": "/upgrade-choices/",
+        "groups": [
+          {
+            "id": "upgrade-basics",
+            "label": "Upgrades",
+            "items": [
+              {
+                "id": "upgrade-choices",
+                "label": "Upgrade Choices",
+                "href": "/upgrade-choices/",
+                "pageId": "upgrade-choices"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reference",
+        "label": "Reference",
+        "href": "/release-and-steam-facts/",
+        "groups": [
+          {
+            "id": "steam-facts",
+            "label": "Steam Facts",
+            "items": [
+              {
+                "id": "release-and-steam-facts",
+                "label": "Release & Steam Facts",
+                "href": "/release-and-steam-facts/",
+                "pageId": "release-and-steam-facts"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "utilities": [
+      {
+        "id": "search",
+        "label": "Search",
+        "href": "/search/"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "page": {
+        "id": "controls-and-timing",
+        "title": "Controls & Timing",
+        "href": "/controls-and-timing/"
+      },
+      "facts": [
+        {
+          "id": "fact-input",
+          "label": "Core input",
+          "value": "Press, hold, and release a single button",
+          "verified": true
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceId": "evidence-steam-store",
+          "sourceType": "official",
+          "sourceRef": "https://store.steampowered.com/app/4513480/Scarlet_Skips/",
+          "finding": "The official Steam page says Scarlet Skips is played entirely with press, hold, and release inputs of a single button.",
+          "lastVerified": "2026-08-31T00:00:00Z"
+        }
+      ],
+      "freshness": {
+        "version": "pre-release",
+        "platform": "Windows / Steam",
+        "dataWindow": "2026-08-31"
+      },
+      "assets": [],
+      "primitiveData": [
+        {
+          "instanceId": "controls-answer",
+          "primitiveId": "A01",
+          "payload": {
+            "title": "Controls & Timing",
+            "task": "Understand the input model",
+            "subject": "Scarlet Skips"
+          },
+          "evidenceRefs": [
+            "evidence-steam-store"
+          ],
+          "mediaRefs": []
+        },
+        {
+          "instanceId": "controls-scope",
+          "primitiveId": "A03",
+          "payload": {
+            "scope": "Confirmed before launch: one button uses press, hold, and release inputs. Exact key bindings and timing values are not verified in the current official evidence.",
+            "caveat": "Recheck the live game and store data at launch."
+          },
+          "evidenceRefs": [
+            "evidence-steam-store"
+          ],
+          "mediaRefs": []
+        }
+      ],
+      "id": "controls-and-timing",
+      "title": "Controls & Timing",
+      "href": "/controls-and-timing/",
+      "query": "scarlet skips controls",
+      "playerProblem": "understand the confirmed one-button input model without relying on unverified timing claims",
+      "primaryTask": "mechanics",
+      "resolverEvidence": {
+        "serpSignals": [
+          "Search results show repeated interest in how the one-button input works; exact timing details are not independently supported."
+        ]
+      },
+      "priority": 1
+    },
+    {
+      "page": {
+        "id": "upgrade-choices",
+        "title": "Upgrade Choices",
+        "href": "/upgrade-choices/"
+      },
+      "facts": [
+        {
+          "id": "fact-upgrades",
+          "label": "Confirmed upgrade loop",
+          "value": "Level-ups offer 3 random power-ups; 10 upgrade cards can stack and combine",
+          "verified": true
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceId": "evidence-steam-store",
+          "sourceType": "official",
+          "sourceRef": "https://store.steampowered.com/app/4513480/Scarlet_Skips/",
+          "finding": "The official page confirms three random power-up choices, ten upgrade cards, and stackable/combining upgrades.",
+          "lastVerified": "2026-08-31T00:00:00Z"
+        },
+        {
+          "evidenceId": "evidence-serp-upgrades",
+          "sourceType": "serp",
+          "sourceRef": "serp://scarlet-skips-upgrades",
+          "finding": "Search results show upgrade/build interest, but no named-card ranking is independently verified.",
+          "lastVerified": "2026-08-31T00:00:00Z"
+        }
+      ],
+      "freshness": {
+        "version": "pre-release",
+        "platform": "Windows / Steam",
+        "dataWindow": "2026-08-31"
+      },
+      "assets": [],
+      "primitiveData": [
+        {
+          "instanceId": "upgrade-answer",
+          "primitiveId": "A01",
+          "payload": {
+            "title": "Upgrade Choices",
+            "task": "Compare confirmed upgrade decisions",
+            "subject": "Scarlet Skips"
+          },
+          "evidenceRefs": [
+            "evidence-steam-store"
+          ],
+          "mediaRefs": []
+        },
+        {
+          "instanceId": "upgrade-state",
+          "primitiveId": "S02",
+          "payload": {
+            "label": "Research state",
+            "value": "Pre-release: the upgrade system is confirmed, but exact card data is unresolved.",
+            "applicability": "Current as of 2026-08-31"
+          },
+          "evidenceRefs": [
+            "evidence-steam-store"
+          ],
+          "mediaRefs": []
+        },
+        {
+          "instanceId": "upgrade-comparison",
+          "primitiveId": "D01",
+          "payload": {
+            "options": [
+              {
+                "id": "confirmed",
+                "label": "Use confirmed facts"
+              },
+              {
+                "id": "wait",
+                "label": "Wait for card data"
+              }
+            ],
+            "dimensions": [
+              {
+                "id": "basis",
+                "label": "Evidence basis"
+              },
+              {
+                "id": "use",
+                "label": "Safe use now"
+              }
+            ],
+            "cells": [
+              {
+                "optionId": "confirmed",
+                "dimensionId": "basis",
+                "value": "Official Steam listing"
+              },
+              {
+                "optionId": "confirmed",
+                "dimensionId": "use",
+                "value": "Understand the 3-choice, 10-card, stack/combine loop"
+              },
+              {
+                "optionId": "wait",
+                "dimensionId": "basis",
+                "value": "Launch or developer evidence needed"
+              },
+              {
+                "optionId": "wait",
+                "dimensionId": "use",
+                "value": "Named best upgrades and builds"
+              }
+            ]
+          },
+          "evidenceRefs": [
+            "evidence-steam-store",
+            "evidence-serp-upgrades"
+          ],
+          "mediaRefs": []
+        },
+        {
+          "instanceId": "upgrade-conditions",
+          "primitiveId": "D03",
+          "payload": {
+            "scenarios": [
+              {
+                "condition": "You need verified information before launch",
+                "choice": "Use the official upgrade-system facts",
+                "reason": "They are confirmed on Steam."
+              },
+              {
+                "condition": "You need a named best build",
+                "choice": "Wait for verified card details",
+                "reason": "Names, effects, and rankings are not currently supported."
+              }
+            ]
+          },
+          "evidenceRefs": [
+            "evidence-steam-store",
+            "evidence-serp-upgrades"
+          ],
+          "mediaRefs": []
+        }
+      ],
+      "id": "upgrade-choices",
+      "title": "Upgrade Choices",
+      "href": "/upgrade-choices/",
+      "query": "scarlet skips upgrades",
+      "playerProblem": "understand what is confirmed about upgrade choices before trusting a named build or ranking",
+      "primaryTask": "choice-comparison",
+      "resolverEvidence": {
+        "serpSignals": [
+          "Search results show interest in upgrades and builds, but no named-card ranking is independently verified."
+        ]
+      },
+      "priority": 2
+    },
+    {
+      "page": {
+        "id": "release-and-steam-facts",
+        "title": "Release & Steam Facts",
+        "href": "/release-and-steam-facts/"
+      },
+      "facts": [
+        {
+          "id": "fact-release",
+          "label": "Planned release",
+          "value": "September 3, 2026",
+          "verified": true
+        },
+        {
+          "id": "fact-platform",
+          "label": "Platform",
+          "value": "Windows / Steam",
+          "verified": true
+        },
+        {
+          "id": "fact-developer",
+          "label": "Developer / publisher",
+          "value": "Yerk Games",
+          "verified": true
+        },
+        {
+          "id": "fact-features",
+          "label": "Store features",
+          "value": "Single-player and Steam Achievements",
+          "verified": true
+        }
+      ],
+      "evidence": [
+        {
+          "evidenceId": "evidence-steam-store",
+          "sourceType": "official",
+          "sourceRef": "https://store.steampowered.com/app/4513480/Scarlet_Skips/",
+          "finding": "Steam lists the planned date, Windows/Steam availability, Yerk Games, English interface, single-player, and Steam Achievements; the product is not yet available.",
+          "lastVerified": "2026-08-31T00:00:00Z"
+        },
+        {
+          "evidenceId": "evidence-serp-state",
+          "sourceType": "serp",
+          "sourceRef": "serp://scarlet-skips-release-steam-deck-achievements",
+          "finding": "Search results reinforce the pre-release state; Steam Deck compatibility and achievement requirements remain unresolved.",
+          "lastVerified": "2026-08-31T00:00:00Z"
+        }
+      ],
+      "freshness": {
+        "version": "pre-release",
+        "platform": "Windows / Steam",
+        "dataWindow": "2026-08-31"
+      },
+      "assets": [],
+      "primitiveData": [
+        {
+          "instanceId": "release-answer",
+          "primitiveId": "A01",
+          "payload": {
+            "title": "Release & Steam Facts",
+            "task": "Check current game facts",
+            "subject": "Scarlet Skips"
+          },
+          "evidenceRefs": [
+            "evidence-steam-store"
+          ],
+          "mediaRefs": []
+        },
+        {
+          "instanceId": "release-quick-answer",
+          "primitiveId": "A02",
+          "payload": {
+            "answer": "Scarlet Skips is planned for September 3, 2026 on Windows via Steam, but the Steam listing currently says it is not yet available.",
+            "qualifier": "Recheck the store at launch; Steam Deck compatibility and achievement requirements are unresolved here."
+          },
+          "evidenceRefs": [
+            "evidence-steam-store",
+            "evidence-serp-state"
+          ],
+          "mediaRefs": []
+        },
+        {
+          "instanceId": "release-facts",
+          "primitiveId": "E01",
+          "payload": {
+            "facts": [
+              {
+                "label": "Developer / publisher",
+                "value": "Yerk Games",
+                "state": "verified"
+              },
+              {
+                "label": "Interface",
+                "value": "English",
+                "state": "verified"
+              },
+              {
+                "label": "Store features",
+                "value": "Single-player; Steam Achievements",
+                "state": "verified"
+              },
+              {
+                "label": "Steam Deck",
+                "value": "Compatibility verdict not currently verified",
+                "state": "unresolved"
+              }
+            ]
+          },
+          "evidenceRefs": [
+            "evidence-steam-store",
+            "evidence-serp-state"
+          ],
+          "mediaRefs": []
+        }
+      ],
+      "id": "release-and-steam-facts",
+      "title": "Release & Steam Facts",
+      "href": "/release-and-steam-facts/",
+      "query": "scarlet skips release date",
+      "playerProblem": "check the current release and Steam listing state without treating pre-release metadata as a launch guarantee",
+      "primaryTask": "entity-lookup",
+      "resolverEvidence": {
+        "serpSignals": [
+          "Search results reinforce the pre-release state; Steam Deck compatibility and achievement requirements remain unresolved."
+        ]
+      },
+      "priority": 3
+    }
+  ]
+}
