@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "templateVersion": "2.0.0",
+  "generatorVersion": "1.0.0",
+  "specHash": "636d8b719bb2e7eea919aa765db1671885e8328f38adf945a599e56cf786f9d0",
+  "siteId": "scarlet-skips",
+  "createdFromSpec": "site-spec.yaml",
+  "managedFiles": [
+    {
+      "path": "public/ff7983aa-e04a-4f75-8a23-26bdbcf35ff3.txt",
+      "sha256": "8256389b4dcc299346dff09309cf57ef40e468a40f300de3e8152744b71d2577",
+      "kind": "other"
+    },
+    {
+      "path": "src/config/indexnow-key.json",
+      "sha256": "ee0945690705bdc28b85ec07edd4d6c858492e988950569f028088433f7a32b5",
+      "kind": "config"
+    },
+    {
+      "path": "src/config/site.generated.ts",
+      "sha256": "f97740fc4bd99b3db0368ae430d5a09eada878c8527fd088e41c2d6bfc908650",
+      "kind": "config"
+    },
+    {
+      "path": "src/content/docs/index.mdx",
+      "sha256": "79ccb73b5ee55ebe28a248025524f6e872f4a3876c19929429128acb6987f611",
+      "kind": "hub"
+    },
+    {
+      "path": "src/content/docs/starter/getting-started.md",
+      "sha256": "08ceb6c55652e3760e30f3dee4c5078845569cd1335b651d27411d8754f010d1",
+      "kind": "page"
+    }
+  ],
+  "managedAssets": []
+}

@@ -8,7 +8,7 @@ const searchIsActive = searchUtility?.id === currentPageId;
 ---
 <header class="v4-global-header">
   <div class="v4-global-header-main">
-    <a class="v4-global-brand" href="/v4-preview/"><span class="v4-mark">EF</span><span>{game.name}</span></a>
+    <a class="v4-global-brand" href="/v4-preview/"><span class="v4-mark">{game.name.split(/\s+/).map((part) => part[0]).join('').slice(0, 2).toUpperCase()}</span><span>{game.name}</span></a>
     <nav class="v4-primary-nav" aria-label="Primary navigation">
       {navigation.primary.map((item) => <a class:list={{ 'is-active': isActive(item) }} aria-current={isActive(item) ? 'page' : undefined} href={item.href}>{item.label}</a>)}
     </nav>

@@ -7,8 +7,8 @@ const searchable = generated.pages.map((page) => ({ id: page.id, title: page.tit
 ---
 <html lang="en"><head><title>Search - {generated.game.name}</title></head><body class="v4-shell"><main class="v4-home" data-v4-search-page>
   <V4GlobalHeader game={generated.game} navigation={generated.navigation} currentPageId="search" />
-  <header class="v4-answer-header"><p class="v4-kicker">Guide search</p><h1>Search Emberfall</h1><p class="v4-muted">Find items, guides, locations, tools, and answers.</p></header>
-  <form class="v4-search-form" role="search"><label for="v4-search-input">Search the guide<input id="v4-search-input" name="q" type="search" placeholder="Try: forge, class, calendar" autocomplete="off" autofocus /></label><button class="v4-action" type="submit">Search</button></form>
+  <header class="v4-answer-header"><p class="v4-kicker">Guide search</p><h1>Search {generated.game.name}</h1><p class="v4-muted">Find answers from the current guide.</p></header>
+  <form class="v4-search-form" role="search"><label for="v4-search-input">Search the guide<input id="v4-search-input" name="q" type="search" placeholder="Try: controls, upgrades, release" autocomplete="off" autofocus /></label><button class="v4-action" type="submit">Search</button></form>
   <p class="v4-search-status" aria-live="polite" data-v4-search-status>{searchable.length} indexed answers</p>
   <section class="v4-search-results" aria-label="Search results" data-v4-search-results>{searchable.map((item) => <a class="v4-search-result" href={item.href} data-search-text={`${item.title} ${item.type} ${item.query} ${item.problem}`}><span class="v4-search-type">{item.type}</span><strong>{item.title}</strong><small>{item.problem}</small></a>)}</section>
 </main></body><script is:inline>

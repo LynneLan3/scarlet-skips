@@ -1,6 +1,6 @@
 ---
 // @ts-nocheck
-const { primitive, page } = Astro.props;
+const { primitive, page, gameName } = Astro.props;
 const p = primitive.payload ?? {};
 const evidence = new Map((page.pageData.evidence ?? []).map((item) => [item.evidenceId, item]));
 const media = new Map((page.pageData.media ?? []).map((item) => [item.mediaId, item]));
@@ -10,7 +10,7 @@ const findCell = (optionId, dimensionId) => p.cells?.find((item) => item.optionI
 const titleByPrimitive = { E01: 'Quick facts', E02: 'Collection', P01: 'What you need', P02: 'Steps', P03: 'Milestones', P04: 'When it fails', L03: 'Route', E03: 'Available gear', D01: 'Compare options', D02: 'Current ranking', D03: 'Choose by situation', X03: 'Formula', X04: 'Calculator', X05: 'Current build' };
 const title = titleByPrimitive[primitive.id] ?? '';
 ---
-{primitive.id === 'A01' && <header class="v4-answer-header"><p class="v4-kicker">Emberfall guide{p.subject && ` / ${p.subject}`}</p><h1>{page.title}</h1><p class="v4-muted">{page.pageData.intent.playerProblem}</p>{mediaRefs.map((item) => <figure class="v4-identity-media"><img src={item.localRef ?? item.source} alt={item.alt} width={item.width ?? 720} height={item.height ?? 420} />{item.caption && <figcaption>{item.caption}</figcaption>}</figure>)}</header>}
+{primitive.id === 'A01' && <header class="v4-answer-header"><p class="v4-kicker">{gameName} guide{p.subject && ` / ${p.subject}`}</p><h1>{page.title}</h1><p class="v4-muted">{page.pageData.intent.playerProblem}</p>{mediaRefs.map((item) => <figure class="v4-identity-media"><img src={item.localRef ?? item.source} alt={item.alt} width={item.width ?? 720} height={item.height ?? 420} />{item.caption && <figcaption>{item.caption}</figcaption>}</figure>)}</header>}
 {primitive.id === 'A02' && <aside class="v4-quick-answer"><span class="v4-kicker">Quick answer</span><strong>{p.answer}</strong>{p.qualifier && <small>{p.qualifier}</small>}{refs.length > 0 && <small class="v4-evidence">{refs[0].finding}</small>}{p.nextAction && <a href={p.nextAction.href ?? p.nextAction}>Continue</a>}</aside>}
 {primitive.id === 'A03' && <aside class="v4-context"><strong>{p.scope}</strong>{p.caveat && <span>{p.caveat}</span>}{p.conditions?.map((item) => <span>{item}</span>)}</aside>}
 {primitive.id === 'S01' && <div class="v4-state"><span>Version</span><strong>{p.value}</strong>{p.applicability && <small>{p.applicability}</small>}</div>}
