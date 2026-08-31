@@ -1,0 +1,24 @@
+---
+import generated from '../v4/generated/example-site.json';
+import V4GlobalHeader from '../components/v4/V4GlobalHeader.astro';
+import '../v4/visual-system.css';
+
+const pages = generated.pages;
+const page = (id: string) => pages.find((item) => item.id === id);
+const hotNow = page('ember-core');
+const startHere = [page('forge-guide'), page('marsh-map')].filter(Boolean);
+const primaryTool = page('armory-db');
+const browseGroups = [
+  { label: 'Find an item', page: page('ember-core'), description: 'Identity, source, use, and current state.' },
+  { label: 'Follow a procedure', page: page('forge-guide'), description: 'Requirements, steps, and recovery.' },
+  { label: 'Understand a system', page: page('heat-system'), description: 'Rules, variables, and a working calculator.' },
+];
+---
+<html lang="en"><head><title>{generated.game.name} · Utility Wiki</title></head><body class="v4-shell"><main class="v4-home">
+  <V4GlobalHeader game={generated.game} navigation={generated.navigation} currentPageId="home" />
+  <header class="v4-site-identity"><div><p class="v4-kicker">Example game guide</p><h1>{generated.game.name}</h1><p>Find the next useful answer for the Emberfall cycle.</p></div></header>
+  {hotNow && <section class="v4-home-section v4-hot-now"><div class="v4-section-heading"><div><span class="v4-kicker">Hot now</span><h2>Start with Ember Core</h2></div></div><a class="v4-feature-link" href={hotNow.href}><span><strong>{hotNow.title}</strong><small>Find its source, use, and current facts.</small></span><span class="v4-link-arrow" aria-hidden="true">Open</span></a></section>}
+  <section class="v4-home-section"><div class="v4-section-heading"><div><span class="v4-kicker">Start here</span><h2>Pick your next task</h2></div></div><div class="v4-link-grid">{startHere.map((item) => item && <a class="v4-home-link" href={item.href}><strong>{item.title}</strong><small>{item.id === 'forge-guide' ? 'Forge a tempered tool step by step.' : 'Find the marked resource location.'}</small><span class="v4-link-arrow" aria-hidden="true">Open</span></a>)}</div></section>
+  {primaryTool && <section class="v4-home-section v4-tool-entry"><div><span class="v4-kicker">Primary tool</span><h2>{primaryTool.title}</h2><p>Search the armory, sort the items, and arrange a local build workspace.</p></div><a class="v4-action" href={primaryTool.href}>Open planner</a></section>}
+  <section class="v4-home-section"><div class="v4-section-heading"><div><span class="v4-kicker">Browse by task</span><h2>Find the right guide</h2></div></div><div class="v4-browse-grid">{browseGroups.map((group) => group.page && <a class="v4-browse-link" href={group.page.href}><strong>{group.label}</strong><span>{group.description}</span></a>)}</div></section>
+</main></body></html>
